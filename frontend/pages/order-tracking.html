@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Tracking | Sabah Digital Force</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/branding/sdf-favicon.svg">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/layouts.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+  <header class="site-header" id="sdf-navbar"></header>
+  <main>
+<section class="section">
+  <div class="container" style="max-width:680px;">
+    <span class="eyebrow">Order Status</span>
+    <h1>Track Your Marketplace Order</h1>
+    <div class="card" style="margin-top:1.5rem;">
+      <form id="order-tracking-form">
+        <div class="form-group">
+          <label class="form-label" for="trk-num">Order Number (e.g. MKT-20261206-XXXXXX)</label>
+          <input class="form-control" id="trk-num" name="order_number" required>
+        </div>
+        <button type="submit" class="btn btn-primary">Check Status</button>
+      </form>
+    </div>
+    <div id="tracking-result" style="margin-top:1.5rem;"></div>
+  </div>
+</section>
+</main>
+  <footer class="site-footer" id="sdf-footer"></footer>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>
